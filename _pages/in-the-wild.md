@@ -15,6 +15,7 @@ Here's me in the wild — op-eds, commentary, and creative work outside of forma
 
 ## Blog Posts
 
+- ["Home Distilling at a Crossroads: Supreme Court to Review Federal 1868 Ban"](https://knee.wvu.edu/publications/knee-center-blog/2026/11/09/home-distilling-at-a-crossroads-supreme-court-to-review-federal-1868-ban) — *Knee Regulatory Research Center Blog*, November 2026
 - ["Occupational Licensing Beyond the Grave: A Look into Necromancer Licensing"](https://knee.wvu.edu/publications/knee-center-blog/2026/11/02/occupational-licensing-beyond-the-grave-a-look-into-necromancer-licensing) — *Knee Regulatory Research Center Blog*, November 2026
 - ["Behind the Snapshot: Third-Party Transparency"](https://knee.wvu.edu/publications/knee-center-blog/2026/09/22/behind-the-snapshot-third-party-transparency) — *Knee Regulatory Research Center Blog*, September 2026
 - ["Behind the Snapshot: Digging into Licensing Transparency"](https://knee.wvu.edu/publications/knee-center-blog/2026/09/11/behind-the-snapshot-digging-into-licensing-transparency) — *Knee Regulatory Research Center Blog*, September 2026
