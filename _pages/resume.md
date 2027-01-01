@@ -31,11 +31,11 @@ redirect_from:
 
 **Game Master** — Xscape LLC, Morgantown, WV
 *June 2019 – April 2022*
-- Welcomed groups and briefed them on rules and gameplay
+- Welcomed groups and addressed rules and tips before bringing them into their game
 - Started and moderated escape room sessions in progress
-- Provided calibrated clues without revealing solutions
-- Ensured a positive group experience regardless of outcome
-- Tracked daily game counts and merchandise sales in Google Sheets
+- Moderated games and directed groups using clues when stuck, without revealing the answer
+- Ensured a positive group experience regardless of game outcome
+- Tabulated daily games, t-shirt, and wristband revenue using Google Sheets
 - Coordinated with coworkers on game scheduling across time slots
 
 **Research Assistant** — Bureau of Business & Economic Research, WVU, Morgantown, WV
