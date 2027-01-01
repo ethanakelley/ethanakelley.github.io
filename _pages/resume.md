@@ -17,15 +17,17 @@ redirect_from:
 *August 2025 – Present*
 - Co-drafted research papers on artificial intelligence, occupational regulation, and economic freedom with faculty and research colleagues
 - Cleaned and processed AI, occupational licensing, and economic freedom datasets using R and Python
-- Conducted literature reviews on AI, occupational licensing, and economic freedom research
-- Drafted literature review sections for ongoing research projects
+- Conducted and drafted literature reviews on AI, occupational licensing, and economic freedom research projects
+- Co-drafted and submitted research project grants with colleagues.
 
 **Legislative Analyst** — Knee Regulatory Research Center, Morgantown, WV
 *April 2022 – Present*
-- Collect and analyze regulatory data for occupations in the Center's licensing database
-- Draft op-eds on occupational regulation news and research
-- Maintain and update the Center's in-house regulatory database
-- Support broader research initiatives at the Center
+- Collected, analyzed, and interpreted regulatory data for specific professions and industries
+- Entered collected and analyzed data into the Center's regulatory database; updated and maintained it on an annual basis
+- Collaborated on reports with research team members
+- Contributed to editorial writings, projects, and blogs on occupational licensing and research findings
+- Drafted op-eds on occupational regulation news and research
+- Produced data visualizations using gathered profession-level data.
 
 **Game Master** — Xscape LLC, Morgantown, WV
 *June 2019 – April 2022*
@@ -34,16 +36,17 @@ redirect_from:
 - Provided calibrated clues without revealing solutions
 - Ensured a positive group experience regardless of outcome
 - Tracked daily game counts and merchandise sales in Google Sheets
-- Coordinated scheduling with coworkers across time slots
+- Coordinated with coworkers on game scheduling across time slots
 
 **Research Assistant** — Bureau of Business & Economic Research, WVU, Morgantown, WV
 *January 2021 – April 2021*
-- Planned and reviewed analytical tasks for a regional economic forecast (Huntington, WV)
-- Collected and organized regional economic indicators and news coverage
-- Applied econometric techniques and evaluated statistical models with supervising faculty
-- Built data visualizations in Excel and PowerPoint to communicate findings
-- Co-authored written report and presentation materials
-- Presented forecast to local leaders; report published by WVU BBER
+- Assisted in planning and reviewing tasks for an economic forecast with overseeing professors and fellow research assistants
+- Gathered and compiled data for the Huntington, WV region
+- Collected news articles on significant regional economic events
+- Applied econometric techniques and critiqued statistical models with overseeing professors
+- Co-created data visualizations using Excel and PowerPoint with team members
+- Drafted a written report and presented the forecast results to local Huntington-area leaders
+- Report published by the Bureau of Business and Economic Research at West Virginia University
 
 ## Certifications
 
